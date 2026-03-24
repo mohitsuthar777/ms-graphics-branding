@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ગ્રાફિક ડિઝાઇન સર્વિસ</title>
+
+<style>
+
+/* BODY */
+body {
+  background: #121212;
+  color: #FFFFFF;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  background: #121212;
+  border-bottom: 1px solid #FFD700;
+  text-align: center;
+  padding: 25px;
+}
+
+/* BUTTONS */
+.btn {
+  background: #FFD700;
+  color: #121212;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #C9A646;
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #1E1E1E;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #FFD700;
+  box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+
+/* PRICE */
+.price {
+  color: #FFD700;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* HIGHLIGHT */
+.highlight {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+/* FORM */
+form input, form select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #FFD700;
+  background: #1E1E1E;
+  color: #FFFFFF;
+}
+
+form input::placeholder {
+  color: #B0B0B0;
+}
+
+form button {
+  background: #FFD700;
+  color: #121212;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #C9A646;
+}
+
+/* FLOAT BUTTON */
+.float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #FFD700;
+  color: #121212;
+  padding: 14px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #000;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎨 MS Graphics</h1>
+  <p>તમારી બ્રાન્ડને પ્રોફેશનલ લુક આપો 🚀</p>
+
+  <a href="tel:918469885630" class="btn">📞 Call કરો</a>
+  <a href="https://wa.me/918469885630" class="btn">💬 WhatsApp કરો</a>
+</header>
+
+<div class="container">
+
+<!-- Yearly Plan -->
+<div class="card">
+<h2>📅 Yearly Plan (Festival + Social Media)</h2>
+<ul>
+<li>🎉 25–30 ફેસ્ટિવલ કવર</li>
+<li>🖼️ 1–2 પોસ્ટર</li>
+<li class="highlight">📱 FREE સોશિયલ મીડિયા પોસ્ટ (2–4 પ્રતિ મહિનો)</li>
+<li>✏️ 2–3 રિવિઝન</li>
+<li>📦 HD JPG/PNG</li>
+</ul>
+<p class="price">₹5,999 – ₹8,999 / વર્ષ</p>
+</div>
+
+<!-- Single Poster -->
+<div class="card">
+<h2>🖼️ સિંગલ પોસ્ટર</h2>
+<ul>
+<li>નોર્મલ: ₹150 – ₹300</li>
+<li>પ્રિમિયમ: ₹300 – ₹600</li>
+</ul>
+</div>
+
+<!-- Monthly -->
+<div class="card">
+<h2>📆 માસિક પ્લાન</h2>
+
+<p><b>Basic</b> – 8 પોસ્ટ</p>
+<p class="price">₹1,499 – ₹2,499</p>
+
+<p><b>Standard</b> – 12–15 પોસ્ટ</p>
+<p class="price">₹2,999 – ₹4,999</p>
+
+<p><b>Premium</b> – 20–25 પોસ્ટ</p>
+<p class="price">₹5,999 – ₹8,999</p>
+</div>
+
+<!-- Extra -->
+<div class="card">
+<h2>➕ વધારાની સર્વિસ</h2>
+<ul>
+<li>ઝડપી ડિલિવરી: ₹100 – ₹300</li>
+<li>લોગો: ₹500 – ₹2000</li>
+<li>રીલ/વિડિયો: ₹500 – ₹1500</li>
+</ul>
+</div>
+
+<!-- FORM -->
+<div class="card">
+<h2>📝 ઓર્ડર ફોર્મ</h2>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="તમારું નામ" required>
+<input type="text" id="business" placeholder="બિઝનેસ નામ" required>
+
+<select id="plan">
+<option>Yearly Plan</option>
+<option>Monthly Plan</option>
+<option>Single Poster</option>
+</select>
+
+<button type="submit">📤 WhatsApp પર ઓર્ડર મોકલો</button>
+</form>
+
+</div>
+
+</div>
+
+<!-- FLOAT -->
+<a href="https://wa.me/918469885630" class="float">💬</a>
+
+<footer>
+<p>📞 આજે જ સંપર્ક કરો 🚀</p>
+</footer>
+
+<script>
+function sendToWhatsApp() {
+var name = document.getElementById("name").value;
+var business = document.getElementById("business").value;
+var plan = document.getElementById("plan").value;
+
+var message = "નામ: " + name + "%0A"
+            + "બિઝનેસ: " + business + "%0A"
+            + "પ્લાન: " + plan;
+
+window.open("https://wa.me/918469885630?text=" + message, "_blank");
+}
+</script>
+
+</body>
+  </html>
